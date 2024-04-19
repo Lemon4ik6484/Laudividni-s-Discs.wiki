@@ -1,4 +1,5 @@
 ## Melodyte Ore generates in the overworld below Y level -16.
+![melodyte_ore](https://github.com/Lemon4ik6484/Laudividni-s-Discs/assets/74058717/6b0d9e74-44e2-423c-9d5f-cde1748c1101)
 
 **You have to craft melodyte with a specific mineral to obtain needed melodyte.**
 
