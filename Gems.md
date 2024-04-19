@@ -1,4 +1,4 @@
-## Melodyte Ore generates in the overworld below level -16.
+## Melodyte Ore generates in the overworld below Y level -16.
 
 **You have to craft melodyte with a specific mineral to obtain needed melodyte.**
 
